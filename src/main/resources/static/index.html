@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NoteMind AI · Study room</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <aside>
+    <header><strong><span class="logo">✳</span> NoteMind <small>AI</small></strong>
+      <button id="toggle" aria-expanded="false" aria-controls="library">Library</button>
+    </header>
+    <section id="library">
+      <button id="upload">＋ Upload PDF</button>
+      <input type="file" id="file" accept=".pdf,application/pdf" hidden>
+      <div id="drop">Drop one PDF here<br>Up to 100 MB</div>
+      <div class="row"><b>Documents</b><button id="refresh">Refresh</button></div>
+      <div id="notice" role="status"></div>
+      <div id="docs"></div>
+    </section>
+  </aside>
+  <main>
+    <header class="top"><b>Study room</b><span id="account"></span><button id="logout">Log out</button><button id="reset">＋ New chat</button></header>
+    <section id="feed">
+      <div id="welcome">
+        <svg width="94" height="84" viewBox="0 0 94 84" aria-hidden="true">
+          <path fill="#bee6d1" d="M8 25Q30 22 46 35V74Q28 62 8 64Z"/>
+          <path fill="#85c6ad" d="M86 25Q64 22 48 35V74Q66 62 86 64Z"/>
+          <path fill="#11624f" d="M48 1Q50 15 63 17Q50 19 48 32Q46 19 33 17Q46 15 48 1"/>
+          <path d="M17 36Q29 36 39 42M17 46Q29 46 39 52M78 36Q66 36 55 42M78 46Q66 46 55 52" stroke="#216a56" fill="none" stroke-width="2"/>
+        </svg>
+        <h1>Ask your notes</h1>
+        <p id="hint">Loading your documents…</p>
+        <div id="ideas" hidden>
+          <button>What is inheritance in Java?</button>
+          <button>How does overloading differ from overriding?</button>
+          <button>Compare String and StringBuilder.</button>
+        </div>
+      </div>
+      <div id="messages" role="log" aria-label="Conversation"></div>
+    </section>
+    <footer>
+      <form>
+        <textarea id="question" rows="2" maxlength="1000" required
+          aria-label="Your question" placeholder="Ask about your PDFs…"></textarea>
+        <button id="send" aria-label="Send question">↑</button>
+      </form>
+      <small>Each question is separate. Relevant passages and your question may be sent to Groq.</small>
+    </footer>
+  </main>
+</body>
+</html>

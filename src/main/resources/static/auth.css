@@ -1,0 +1,38 @@
+* {box-sizing:border-box}
+body {margin:0;display:grid;grid-template-columns:46% 54%;min-height:100dvh;background:#fffefa;color:#163b32;font:16px/1.5 system-ui,sans-serif}
+aside {background:radial-gradient(ellipse at center,#eff8ed,#dceee4);display:flex;flex-direction:column;padding:clamp(26px,4vw,66px)}
+.brand {font-weight:750;font-size:23px;letter-spacing:-.9px;display:flex;align-items:center;gap:8px}
+.brand i {display:grid;place-items:center;background:#12624e;color:white;border-radius:11px;width:40px;height:40px;font:26px sans-serif}
+.brand small {font-size:14px;letter-spacing:0;margin-left:-4px}
+.art {margin:auto;text-align:center;padding:36px 0}
+svg {width:min(100%,385px)}
+h1,h2 {font:normal clamp(38px,3.6vw,56px)/1.06 Georgia,serif;letter-spacing:-1.6px;margin:0}
+h2 {margin:26px 0 14px}
+p {color:#516b62;margin:12px 0 28px}
+.art p {max-width:365px;margin:auto}
+main {display:grid;place-items:center;padding:38px 24px}
+section {width:min(100%,398px);min-width:0}
+label {display:block;font-size:14px;font-weight:600;margin:16px 0 0}
+input:not([type=checkbox]) {width:100%;font:normal 16px system-ui;color:inherit;padding:14px;border:1px solid #b6cbbf;background:white;border-radius:11px;margin-top:6px}
+input[type=checkbox] {accent-color:#12624e}
+button {font:600 14px system-ui;color:#12624e;cursor:pointer;background:none;border:none;padding:5px 0}
+button:hover {text-decoration:underline}
+button:disabled {opacity:.55;cursor:wait}
+small {font-size:13px;color:#48675d}
+.box {display:block;position:relative}
+#password {padding-right:65px}
+#show {position:absolute;right:14px;top:16px}
+#forgot {display:block;margin:9px 0 0 auto}
+.primary {display:block;margin-top:22px;background:#12624e;color:white;width:100%;padding:15px;border-radius:11px;font-size:16px}
+.primary:hover {background:#084536;text-decoration:none}
+#links {text-align:center;margin-top:25px;font-size:14px}
+#error {color:#a13227;font-size:14px;margin-top:10px}
+code {display:block;padding:16px;background:#ecf5ed;border-radius:10px;overflow-wrap:anywhere}
+:focus-visible {outline:3px solid #d09c40;outline-offset:2px}
+[hidden] {display:none!important}
+@media(max-width:740px){
+ body {display:block}
+ .art {display:none}
+ aside {background:none;padding:26px 24px}
+ main {padding-top:20px}
+}

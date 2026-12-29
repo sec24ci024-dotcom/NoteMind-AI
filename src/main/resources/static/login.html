@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Log in · NoteMind AI</title>
+<link rel="stylesheet" href="auth.css">
+<script defer src="auth.js"></script>
+</head>
+<body>
+<aside>
+  <div class="brand"><i>✳</i> NoteMind <small>AI</small></div>
+  <div class="art">
+    <svg viewBox="0 0 440 290" role="img" aria-label="Open book under a golden sun">
+      <circle cx="220" cy="138" r="121" fill="#c2e0d0"/>
+      <circle cx="220" cy="118" r="71" fill="#fbca74"/>
+      <g fill="none" stroke="#5f9c85"><path d="M25 150Q210 -96 414 151M42 150Q210 -64 398 151" stroke-dasharray="3 6"/></g>
+      <path fill="#125644" d="M35 162Q123 131 220 193Q317 131 405 162L405 262Q318 226 220 279Q121 226 35 262Z"/>
+      <path fill="#83b69b" d="M48 145Q133 124 220 189Q301 124 392 145V248Q307 217 220 271Q139 217 48 248Z"/>
+      <path fill="#fffdf3" d="M64 124Q148 121 220 187Q288 118 376 124V233Q289 224 220 267Q148 224 64 233Z"/>
+      <path fill="#e7f2e6" d="M220 187Q288 118 376 124V233Q289 224 220 267Z"/>
+      <path d="M88 153Q147 154 197 192M88 173Q147 174 197 208M88 194Q132 193 169 209M243 192Q293 154 352 153M243 208Q293 174 352 173M271 209Q308 193 352 194" fill="none" stroke="#79ac93" stroke-width="4" stroke-linecap="round"/>
+      <path fill="#11624e" d="M220 65Q222 108 254 110Q222 112 220 151Q218 112 186 110Q218 108 220 65M337 49Q339 68 355 70Q339 72 337 89Q335 72 319 70Q335 68 337 49M85 71Q87 85 98 86Q87 87 85 101Q83 87 72 86Q83 85 85 71"/>
+    </svg>
+    <h2>Find the page<br>behind the answer.</h2>
+    <p>Ask questions about your PDFs and follow each citation back to your notes.</p>
+  </div>
+</aside>
+<main>
+<section>
+<h1>Welcome back</h1>
+<p id="intro">Log in to your study room.</p>
+<form method="post" action="/auth/login">
+  <label>Username<input id="username" autocomplete="username" required pattern="[a-zA-Z0-9_]{3,32}" maxlength="32" title="Use 3–32 letters, numbers or underscores"></label>
+  <small id="rules" hidden>3–32 letters, numbers or underscores</small>
+  <label id="recovery" hidden>Recovery code<input id="code" autocomplete="off" spellcheck="false" placeholder="Enter the code you saved"></label>
+  <label><span id="passLabel">Password</span>
+    <span class="box"><input type="password" id="password" required autocomplete="current-password" maxlength="128"><button type="button" id="show">Show</button></span>
+  </label>
+  <small id="length" hidden>Use 15–128 characters. Try a long passphrase.</small>
+  <label id="repeat" hidden>Confirm password<input id="confirm" type="password" maxlength="128" autocomplete="new-password"></label>
+  <button id="forgot" type="button">Forgot password?</button>
+  <div role="alert" id="error"></div>
+  <button class="primary" id="submit">Log in</button>
+</form>
+<div id="saved" hidden>
+  <code id="secret"></code>
+  <label><input type="checkbox" id="ack"> I saved my recovery code privately.</label>
+  <button class="primary" id="continue" disabled>Continue to login</button>
+</div>
+<div id="links"><span id="prompt">New to NoteMind?</span> <button id="switch">Create account</button></div>
+</section>
+</main>
+</body></html>
