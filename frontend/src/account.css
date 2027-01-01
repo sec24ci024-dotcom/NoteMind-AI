@@ -1,0 +1,44 @@
+.gate {display:grid;grid-template-columns:46% 54%;min-height:100dvh;background:#fffefa}
+.brand {padding:42px 9%;display:flex;flex-direction:column;background:radial-gradient(ellipse at center,#f5fbf2,#d8eee4)}
+.brand h1,.entry .primary,.session-bar,.session-bar button {display:flex;align-items:center;gap:10px}
+.story {margin:auto;text-align:center;padding:45px 0}
+.story h2,.entry h2 {font:normal clamp(38px,4vw,65px)/1.04 Georgia,serif;letter-spacing:-.048em}
+.story p {max-width:360px;margin:22px auto;color:#406459;line-height:1.6}
+.art {position:relative;width:205px;height:190px;margin:auto}
+.art::before {content:"";position:absolute;inset:3px 28px 38px;border-radius:50%;background:#ffdc89;box-shadow:0 0 0 14px #cdebd7}
+.art svg {position:absolute;left:50%;transform:translateX(-50%);color:#00553f}
+.art svg:first-child{top:13px;width:45px;height:45px}
+.art svg:last-child {top:36px;width:190px;height:150px;fill:#ffffef;filter:drop-shadow(0 6px 0 #7ab59a)}
+.entry {display:grid;place-items:center;padding:44px 24px}
+.entry form {display:block;width:min(100%,398px)}
+.entry h2 {font-size:42px}
+.entry p,.switch {color:#51675f;margin:12px 0 28px;font-size:15px}
+.entry label {display:block;font-weight:bold;font-size:14px;margin-top:18px}
+.entry input:not([type=checkbox]) {display:block;background:white;width:100%;border:1px solid #b9cec6;border-radius:10px;padding:13px;margin-top:7px;font-size:16px;font-weight:400}
+.entry input:focus {outline:3px solid #b7e6d2;border-color:#006345}
+.entry fieldset p {font-size:13px;margin:5px 0}
+.entry button {color:var(--green);font-weight:600;font-size:14px}
+.entry .primary {width:100%;justify-content:center;background:#006345;color:white;padding:14px;border-radius:10px;font-size:16px;margin-top:22px}
+.entry .primary:hover {background:#034b38}
+.entry .forgot {display:block;margin:12px 0 0 auto}
+.entry .switch {text-align:center;margin-bottom:0}
+.password-box {display:block;position:relative}
+.entry .password-box input[name=password] {padding-right:52px}
+.password-box button {position:absolute;right:4px;top:50%;transform:translateY(-50%);padding:11px}
+.entry code {display:block;overflow-wrap:anywhere;padding:17px;border-radius:10px;background:#e7f5eb}
+.entry input[type=checkbox] {accent-color:#006345}
+[role=alert]:not(:empty) {color:#962723;margin:12px 0;font-size:14px}
+.signed {height:100dvh;display:flex;flex-direction:column}
+.signed .shell {flex:1;min-height:0;height:auto}
+.signed .avatar {display:none}
+.session-bar {justify-content:flex-end;flex-wrap:wrap;color:#0a5037;background:#ecf8f2;padding:8px 22px;font-size:14px}
+.session-bar button {font-weight:bold}
+@media(max-width:760px){
+  .gate {display:block;background:linear-gradient(#e3f5ed,#fffefa 230px)}
+  .brand {background:none;padding:28px 22px}
+  .story {display:none}
+  .entry {padding:30px 22px}
+  .entry h2 {font-size:36px}
+  .entry form,.entry fieldset {min-width:0}
+  .session-bar {font-size:12px}
+}
